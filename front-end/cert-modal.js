@@ -4,16 +4,27 @@ const certModalFrame = document.getElementById('certModalFrame');
 const certModalClose = document.getElementById('certModalClose');
 const certModalDialog = certModal.querySelector('.cert-modal');
 
+let lastFocusedElement = null;
+
 function openCertModal(url) {
+    lastFocusedElement = document.activeElement;
     certModalFrame.src = url;
     certModal.classList.add('active');
     certModal.setAttribute('aria-hidden', 'false');
+    // Shift focus to the close button inside the modal for accessibility
+    setTimeout(() => {
+        certModalClose.focus();
+    }, 100);
 }
 
 function closeCertModal() {
     certModal.classList.remove('active');
     certModal.setAttribute('aria-hidden', 'true');
     certModalFrame.src = '';
+    // Restore focus to the element that opened the modal
+    if (lastFocusedElement) {
+        lastFocusedElement.focus();
+    }
 }
 
 certLinks.forEach(button => {

@@ -7,11 +7,22 @@
     <title>Landing Page — Arthur R. Caldonho</title>
     <meta name="description"
         content="Landing page profissional de Arthur R. Caldonho — portfólio, projetos e contato em uma página.">
-    <!-- Google Fonts Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link rel="canonical" href="https://arthurcaldonho-sketch.github.io/">
+
+    <!-- Content Security Policy (CSP) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'self'; frame-src 'self'; object-src 'none';">
+
+    <!-- Open Graph (Compartilhamento) -->
+    <meta property="og:title" content="Arthur R. Caldonho — Desenvolvedor">
+    <meta property="og:description" content="Portfólio, projetos e contato em uma página.">
+    <meta property="og:image" content="images/profile.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Fallback para navegadores sem JavaScript (Scroll Reveal) -->
+    <noscript>
+        <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
+
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
@@ -243,7 +254,7 @@
                 <button type="button" class="cert-modal-close" id="certModalClose" aria-label="Fechar modal">✕</button>
             </div>
             <div class="cert-modal-body">
-                <iframe id="certModalFrame" src="" title="Certificado" loading="lazy"></iframe>
+                <iframe id="certModalFrame" src="" title="Certificado" loading="lazy" sandbox="allow-same-origin" referrerpolicy="no-referrer"></iframe>
             </div>
             <div class="cert-modal-footer">Clique no X ou fora do modal para fechar.</div>
         </div>
