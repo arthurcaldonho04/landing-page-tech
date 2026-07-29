@@ -35,3 +35,22 @@ document.addEventListener('keydown', event => {
         closeCertModal();
     }
 });
+
+// Animação de revelação ao rolar a página (Scroll Reveal com Intersection Observer)
+const revealElements = document.querySelectorAll('.reveal');
+
+const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target); // Deixa de observar para economizar processamento após revelar
+        }
+    });
+}, {
+    threshold: 0.15, // Gatilho ativado quando 15% do elemento estiver visível
+    rootMargin: '0px 0px -50px 0px' // Margem inferior de segurança para suavizar a entrada
+});
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
