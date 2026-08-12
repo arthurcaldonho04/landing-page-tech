@@ -15,8 +15,32 @@
     <!-- Open Graph (Compartilhamento) -->
     <meta property="og:title" content="Arthur R. Caldonho — Desenvolvedor">
     <meta property="og:description" content="Portfólio, projetos e contato em uma página.">
-    <meta property="og:image" content="images/profile.jpg">
+    <meta property="og:image" content="https://arthurcaldonho-sketch.github.io/images/profile.jpg">
     <meta property="og:type" content="website">
+
+    <!-- Dados estruturados (SEO) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Arthur R. Caldonho",
+        "url": "https://arthurcaldonho-sketch.github.io/",
+        "image": "https://arthurcaldonho-sketch.github.io/images/profile.jpg",
+        "jobTitle": "Desenvolvedor Web",
+        "email": "mailto:arthurcaldonho@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Colatina",
+            "addressRegion": "ES",
+            "addressCountry": "BR"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/arthur-ronchetti-caldonho-14398839b/",
+            "https://github.com/arthurcaldonho-sketch",
+            "https://www.instagram.com/arthur_rc05/"
+        ]
+    }
+    </script>
 
     <!-- Fallback para navegadores sem JavaScript (Scroll Reveal) -->
     <noscript>
@@ -31,10 +55,17 @@
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="#home">Arthur R. Caldonho</a>
-            <nav class="site-nav" aria-label="Navegação principal">
+            <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav"
+                aria-label="Abrir menu de navegação">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
                 <ul>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#competencias">Competências</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
                     <li><a href="#certificados">Certificações</a></li>
                     <li><a href="#experiencia">Experiência</a></li>
                     <li><a href="#contato">Contato</a></li>
@@ -50,6 +81,10 @@
                 <p class="lead">Sou desenvolvedor web, migrando para área do desenvolvimento mobile.
                     <br>Essa Landing Page conta e mostra um pouco de quem sou e o que construi.
                 </p>
+                <div class="hero-ctas">
+                    <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+                    <a class="btn btn-secondary" href="#contato">Fale comigo</a>
+                </div>
             </div>
         </section>
 
@@ -153,25 +188,76 @@
             </div>
         </section>
 
+        <section id="projetos" class="section projects-section reveal">
+            <div class="container">
+                <h2>Projetos</h2>
+                <p>Em breve, projetos reais aparecerão aqui. Por enquanto, esta é a estrutura pronta para receber esse
+                    conteúdo.</p>
+                <div class="cert-grid">
+                    <article class="cert-card project-card">
+                        <span class="project-badge">Em breve</span>
+                        <h3>Nome do projeto</h3>
+                        <p>Breve descrição: problema resolvido, tecnologias usadas e resultado alcançado.</p>
+                        <span class="link project-link-disabled" aria-disabled="true">Ver projeto</span>
+                    </article>
+                    <article class="cert-card project-card">
+                        <span class="project-badge">Em breve</span>
+                        <h3>Nome do projeto</h3>
+                        <p>Breve descrição: problema resolvido, tecnologias usadas e resultado alcançado.</p>
+                        <span class="link project-link-disabled" aria-disabled="true">Ver projeto</span>
+                    </article>
+                    <article class="cert-card project-card">
+                        <span class="project-badge">Em breve</span>
+                        <h3>Nome do projeto</h3>
+                        <p>Breve descrição: problema resolvido, tecnologias usadas e resultado alcançado.</p>
+                        <span class="link project-link-disabled" aria-disabled="true">Ver projeto</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section id="certificados" class="section cert-section reveal">
             <div class="container">
                 <h2>Certificações</h2>
-                <p>Certificados que mostram minha formação prática e técnica.</p>
-                <div class="cert-grid">
-                    <article class="cert-card">
-                        <h3>Git & GitHub</h3>
-                        <p>Certificado Fernanda Kipper Dev — cobre controle de versão, colaboração e fluxo de trabalho
-                            no GitHub.</p>
-                        <button type="button" class="link cert-link"
-                            data-cert="certificates/fernandakipperdev_git_github.pdf">Ver certificado</button>
-                    </article>
-                    <article class="cert-card">
-                        <h3>Arquitetura Web e IA</h3>
-                        <p>Certificado Imersão Alura — mostra fundamentos de arquitetura web, APIs e integração com
-                            inteligência artificial.</p>
-                        <button type="button" class="link cert-link"
-                            data-cert="certificates/imersao_alura_arquitetura_web_ia.pdf">Ver certificado</button>
-                    </article>
+                <p>Certificados que mostram minha formação prática e técnica. Segure e arraste para o lado para ver
+                    todos.</p>
+                <div class="cert-carousel">
+                    <div class="cert-track" id="certTrack">
+                        <article class="cert-card">
+                            <h3>Git & GitHub</h3>
+                            <p>Certificado Fernanda Kipper Dev — cobre controle de versão, colaboração e fluxo de
+                                trabalho no GitHub.</p>
+                            <button type="button" class="link cert-link"
+                                data-cert="certificates/fernandakipperdev_git_github.pdf">Ver certificado</button>
+                        </article>
+                        <article class="cert-card">
+                            <h3>Arquitetura Web e IA</h3>
+                            <p>Certificado Imersão Alura — mostra fundamentos de arquitetura web, APIs e integração
+                                com inteligência artificial.</p>
+                            <button type="button" class="link cert-link"
+                                data-cert="certificates/imersao_alura_arquitetura_web_ia.pdf">Ver certificado</button>
+                        </article>
+                        <article class="cert-card">
+                            <h3>JavaScript: APIs</h3>
+                            <p>Certificado Alura — consumindo e tratando dados de uma API com JavaScript.</p>
+                            <button type="button" class="link cert-link"
+                                data-cert="certificates/alura_javascript_consumindo_dados_api.pdf">Ver
+                                certificado</button>
+                        </article>
+                        <article class="cert-card">
+                            <h3>JavaScript: DOM</h3>
+                            <p>Certificado Alura — manipulação do DOM na web com JavaScript.</p>
+                            <button type="button" class="link cert-link"
+                                data-cert="certificates/alura_javascript_manipulando_dom.pdf">Ver certificado</button>
+                        </article>
+                        <article class="cert-card">
+                            <h3>JavaScript: Arrays</h3>
+                            <p>Certificado Alura — fundamentos e manipulação de arrays em JavaScript.</p>
+                            <button type="button" class="link cert-link"
+                                data-cert="certificates/alura_javascript_conhecendo_arrays.pdf">Ver
+                                certificado</button>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
@@ -182,7 +268,7 @@
                 <div class="cards">
                     <article class="card">
                         <h3>Suporte Técnico e Redes de Internet</h3>
-                        <p class="card-meta">Atual Emprego (Desde 06/04/2026)</p>
+                        <p class="card-meta">Emprego Atual (Desde 6 de abril de 2026)</p>
                         <p>Atuação direta no suporte técnico ao cliente e solução de problemas de conexão. Experiência
                             prática na configuração de antenas de transmissão, roteadores e infraestrutura de rede
                             local.</p>
@@ -259,6 +345,8 @@
             <div class="cert-modal-footer">Clique no X ou fora do modal para fechar.</div>
         </div>
     </div>
+    <script src="nav.js"></script>
+    <script src="cert-carousel.js"></script>
     <script src="cert-modal.js"></script>
 </body>
 
