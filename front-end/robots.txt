@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arthurcaldonho04.github.io/sitemap.xml
+Sitemap: https://landing-page-tech.vercel.app/sitemap.xml
