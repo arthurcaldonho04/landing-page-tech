@@ -1,8 +1,8 @@
 declare const __HAS_RESUME__: boolean
 
 /** ID do formulário no Formspree (o trecho final de https://formspree.io/f/XXXX).
- *  Enquanto estiver vazio, o formulário abre o programa de e-mail do visitante. */
-export const FORMSPREE_ID = ''
+ *  Se ficar vazio, o formulário abre o programa de e-mail do visitante. */
+export const FORMSPREE_ID = 'mljnvjwa'
 
 export const HAS_RESUME = __HAS_RESUME__
 export const RESUME_URL = '/curriculo.pdf'
