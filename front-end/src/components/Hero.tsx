@@ -73,9 +73,9 @@ export function Footer() {
   const { t } = useApp()
   return (
     <footer className="border-t border-line py-8">
-      <div className="wrap flex flex-wrap items-center justify-between gap-4 text-[13px] text-mut">
+      <div className="wrap relative flex flex-col items-center justify-center gap-5 text-center text-[13px] text-mut sm:min-h-10">
         <p>© 2026 Arthur R. Caldonho — {t.footer.rights}</p>
-        <a href="#home" className="icon-btn" aria-label={t.ui.backToTop}><Icon name="up" /></a>
+        <a href="#home" className="icon-btn sm:absolute sm:right-6" aria-label={t.ui.backToTop}><Icon name="up" /></a>
       </div>
     </footer>
   )
