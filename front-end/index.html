@@ -4,17 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page — Arthur R. Caldonho</title>
+    <title>Arthur R. Caldonho | Software Developer</title>
     <meta name="description"
-        content="Landing page profissional de Arthur R. Caldonho — portfólio, projetos e contato em uma página.">
+        content="Portfólio de Arthur R. Caldonho, Software Developer com foco em JavaScript, Node.js, React Native e IA aplicada.">
     <link rel="canonical" href="https://landing-page-tech.vercel.app/">
 
     <!-- Content Security Policy (CSP) -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'self'; frame-src 'self'; object-src 'self';">
 
     <!-- Open Graph (Compartilhamento) -->
-    <meta property="og:title" content="Arthur R. Caldonho — Desenvolvedor">
-    <meta property="og:description" content="Portfólio, projetos e contato em uma página.">
+    <meta property="og:title" content="Arthur R. Caldonho | Software Developer">
+    <meta property="og:description" content="Portfólio de Arthur R. Caldonho, Software Developer com foco em JavaScript, Node.js, React Native e IA aplicada.">
     <meta property="og:image" content="https://landing-page-tech.vercel.app/images/profile.jpg">
     <meta property="og:type" content="website">
 
@@ -26,7 +26,7 @@
         "name": "Arthur R. Caldonho",
         "url": "https://landing-page-tech.vercel.app/",
         "image": "https://landing-page-tech.vercel.app/images/profile.jpg",
-        "jobTitle": "Desenvolvedor Web",
+        "jobTitle": "Software Developer",
         "email": "mailto:arthurcaldonho@gmail.com",
         "address": {
             "@type": "PostalAddress",
@@ -44,7 +44,7 @@
 
     <!-- Fallback para navegadores sem JavaScript (Scroll Reveal) -->
     <noscript>
-        <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+        <style>.reveal, .reveal > .container { opacity: 1 !important; transform: none !important; }</style>
     </noscript>
 
     <link rel="stylesheet" href="style.css">
@@ -78,9 +78,9 @@
         <section id="home" class="hero">
             <div class="container hero-inner">
                 <h1>Olá, eu sou Arthur</h1>
-                <p class="lead">Sou desenvolvedor web, migrando para área do desenvolvimento mobile.
-                    <br>Essa Landing Page conta e mostra um pouco de quem sou e o que construi.
-                </p>
+                <p class="hero-role">Software Developer | JavaScript, Node.js &amp; React Native</p>
+                <p class="lead">Desenvolvo sites e aplicativos para problemas reais, com foco em inteligência artificial
+                    aplicada.</p>
                 <div class="hero-ctas">
                     <a class="btn btn-primary" href="#projetos">Ver projetos</a>
                     <a class="btn btn-secondary" href="#contato">Fale comigo</a>
@@ -92,9 +92,10 @@
             <div class="container about-grid">
                 <div class="about-copy">
                     <h2>Sobre mim</h2>
-                    <p>Sempre fui apaixonado por tecnologia e, atualmente, estou concluindo Sistemas de Informação.
-                        Tenho experiência em suporte técnico, infraestrutura de redes e desenvolvimento web, e estou
-                        direcionando minha carreira para o desenvolvimento mobile com React Native e Flutter.</p>
+                    <p>Sou formado em Sistemas de Informação e desenvolvedor de software, com foco em JavaScript,
+                        Node.js, React Native e IA aplicada. Trabalho com suporte técnico e redes em um provedor de
+                        internet e desenvolvo projetos próprios e para clientes, do site da Clareia ao Wayback, meu
+                        aplicativo de localização.</p>
                     <div class="social-links">
                         <a class="social-link" href="https://www.linkedin.com/in/arthur-ronchetti-caldonho-14398839b/"
                             target="_blank" rel="noopener noreferrer">
@@ -129,7 +130,7 @@
                 </div>
                 <div class="about-photo">
                     <div class="profile-photo" aria-label="Foto de perfil de Arthur">
-                        <img src="images/profile.jpg" alt="Foto de perfil de Arthur" class="profile-image">
+                        <img src="images/profile.webp" alt="Foto de perfil de Arthur" class="profile-image">
                     </div>
                 </div>
             </div>
@@ -139,51 +140,56 @@
             <div class="container">
                 <h2>Competências Técnicas</h2>
                 <div class="tech-grid">
+                    <article class="tech-card tech-js">
+                        <div class="tech-icon" aria-hidden="true"><img src="images/javascriptlogo.svg" alt=""></div>
+                        <h3>JavaScript</h3>
+                        <p>Interatividade dinâmica, manipulação do DOM e lógica de apps.</p>
+                    </article>
+                    <article class="tech-card tech-node">
+                        <div class="tech-icon" aria-hidden="true"><img src="images/nodejslogo.svg" alt=""></div>
+                        <h3>Node.js</h3>
+                        <p>Back-end e APIs com JavaScript.</p>
+                    </article>
+                    <article class="tech-card tech-reactnative">
+                        <div class="tech-icon" aria-hidden="true"><img src="images/reactnative.png" alt=""></div>
+                        <h3>React Native</h3>
+                        <p>Aplicativos móveis para Android e iOS.</p>
+                    </article>
+                    <article class="tech-card tech-react">
+                        <div class="tech-icon" aria-hidden="true"><img src="images/react.png" alt=""></div>
+                        <h3>React</h3>
+                        <p>Interfaces web com componentes reutilizáveis.</p>
+                    </article>
                     <article class="tech-card tech-html">
-                        <div class="tech-icon" aria-hidden="true"><img src="images/html5logo.svg" alt="Logo HTML"></div>
+                        <div class="tech-icon" aria-hidden="true"><img src="images/html5logo.svg" alt=""></div>
                         <h3>HTML</h3>
                         <p>Construção de layouts semânticos e estruturados para web.</p>
                     </article>
                     <article class="tech-card tech-css">
-                        <div class="tech-icon" aria-hidden="true"><img src="images/css3logo.svg" alt="Logo CSS"></div>
+                        <div class="tech-icon" aria-hidden="true"><img src="images/css3logo.svg" alt=""></div>
                         <h3>CSS</h3>
                         <p>Estilos responsivos, animações suaves e design moderno.</p>
                     </article>
-                    <article class="tech-card tech-js">
-                        <div class="tech-icon" aria-hidden="true"><img src="images/javascriptlogo.svg"
-                                alt="Logo JavaScript"></div>
-                        <h3>JavaScript</h3>
-                        <p>Interatividade dinâmica, manipulação do DOM e lógica de apps.</p>
-                    </article>
                     <article class="tech-card tech-python">
-                        <div class="tech-icon" aria-hidden="true"><img src="images/pythonlogo.svg" alt="Logo Python">
-                        </div>
+                        <div class="tech-icon" aria-hidden="true"><img src="images/pythonlogo.svg" alt=""></div>
                         <h3>Python</h3>
                         <p>Automação, scripts e lógica de back-end com clareza de código.</p>
                     </article>
-                </div>
-                <div class="tech-subsection">
-                    <h3>Tecnologias em desenvolvimento</h3>
-                    <div class="tech-grid">
-                        <article class="tech-card tech-react">
-                            <div class="tech-icon" aria-hidden="true"><img src="images/react.png" alt="Logo React">
-                            </div>
-                            <h3>React</h3>
-                            <p>Criação de interfaces ricas para web com componentes reutilizáveis.</p>
-                        </article>
-                        <article class="tech-card tech-reactnative">
-                            <div class="tech-icon" aria-hidden="true"><img src="images/reactnative.png"
-                                    alt="Logo React Native"></div>
-                            <h3>React Native</h3>
-                            <p>Construção de apps móveis com código compartilhado para iOS e Android.</p>
-                        </article>
-                        <article class="tech-card tech-flutter">
-                            <div class="tech-icon" aria-hidden="true"><img src="images/flutterlogo.svg"
-                                    alt="Logo Flutter"></div>
-                            <h3>Flutter</h3>
-                            <p>Apps multiplataforma com interfaces fluidas e alto desempenho.</p>
-                        </article>
-                    </div>
+                    <article class="tech-card tech-git">
+                        <div class="tech-icon" aria-hidden="true"><img src="images/gitlogo.svg" alt=""></div>
+                        <h3>Git &amp; GitHub</h3>
+                        <p>Controle de versão e colaboração em projetos.</p>
+                    </article>
+                    <article class="tech-card tech-ai">
+                        <div class="tech-icon" aria-hidden="true"><img src="images/ailogo.svg" alt=""></div>
+                        <h3>IA aplicada</h3>
+                        <p>Uso de inteligência artificial no desenvolvimento de soluções.</p>
+                    </article>
+                    <article class="tech-card tech-playwright">
+                        <div class="tech-icon" aria-hidden="true"><img src="images/playwrightlogo.svg" alt=""></div>
+                        <h3>Playwright</h3>
+                        <p>Testes automatizados de interface web e API.</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -191,26 +197,41 @@
         <section id="projetos" class="section projects-section reveal">
             <div class="container">
                 <h2>Projetos</h2>
-                <p>Em breve, projetos reais aparecerão aqui. Por enquanto, esta é a estrutura pronta para receber esse
-                    conteúdo.</p>
-                <div class="cert-grid">
+                <p>Projetos que desenvolvi para resolver problemas reais.</p>
+                <div class="project-grid">
                     <article class="cert-card project-card">
-                        <span class="project-badge">Em breve</span>
-                        <h3>Nome do projeto</h3>
-                        <p>Breve descrição: problema resolvido, tecnologias usadas e resultado alcançado.</p>
-                        <span class="link project-link-disabled" aria-disabled="true">Ver projeto</span>
+                        <span class="project-badge">Em testes</span>
+                        <h3>Wayback</h3>
+                        <p>Aplicativo móvel que salva locais importantes, como onde você estacionou o carro, e ajuda a
+                            voltar até eles.</p>
+                        <ul class="project-features">
+                            <li>Funciona sem internet</li>
+                            <li>Pontos com nome, foto e nota</li>
+                            <li>Histórico automático de localização</li>
+                            <li>Visualização no mapa e por bússola</li>
+                            <li>Aviso ao desconectar o Bluetooth do carro</li>
+                        </ul>
+                        <ul class="project-tech" aria-label="Tecnologias do Wayback">
+                            <li>React Native</li>
+                        </ul>
                     </article>
                     <article class="cert-card project-card">
-                        <span class="project-badge">Em breve</span>
-                        <h3>Nome do projeto</h3>
-                        <p>Breve descrição: problema resolvido, tecnologias usadas e resultado alcançado.</p>
-                        <span class="link project-link-disabled" aria-disabled="true">Ver projeto</span>
-                    </article>
-                    <article class="cert-card project-card">
-                        <span class="project-badge">Em breve</span>
-                        <h3>Nome do projeto</h3>
-                        <p>Breve descrição: problema resolvido, tecnologias usadas e resultado alcançado.</p>
-                        <span class="link project-link-disabled" aria-disabled="true">Ver projeto</span>
+                        <span class="project-badge project-badge-live">No ar</span>
+                        <h3>Clareia</h3>
+                        <p>Landing page de uma assessoria de estudos para estudantes do ENEM e do ensino médio, com
+                            apresentação do método, dos planos e dos canais de contato.</p>
+                        <ul class="project-tech" aria-label="Tecnologias da Clareia">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="cert-link" href="https://clareiapage.vercel.app" target="_blank"
+                                rel="noopener noreferrer" aria-label="Ver site da Clareia (abre em nova aba)">Ver site</a>
+                            <a class="cert-link" href="https://github.com/arthurcaldonho04/Clareia_Landing-Page"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Ver código da Clareia no GitHub (abre em nova aba)">Ver código</a>
+                        </div>
                     </article>
                 </div>
             </div>
@@ -224,18 +245,18 @@
                 <div class="cert-carousel">
                     <div class="cert-track" id="certTrack">
                         <article class="cert-card">
-                            <h3>Git & GitHub</h3>
-                            <p>Certificado Fernanda Kipper Dev — cobre controle de versão, colaboração e fluxo de
-                                trabalho no GitHub.</p>
-                            <button type="button" class="link cert-link"
-                                data-cert="certificates/fernandakipperdev_git_github.pdf">Ver certificado</button>
-                        </article>
-                        <article class="cert-card">
                             <h3>Arquitetura Web e IA</h3>
                             <p>Certificado Imersão Alura — mostra fundamentos de arquitetura web, APIs e integração
                                 com inteligência artificial.</p>
                             <button type="button" class="link cert-link"
                                 data-cert="certificates/imersao_alura_arquitetura_web_ia.pdf">Ver certificado</button>
+                        </article>
+                        <article class="cert-card">
+                            <h3>Git & GitHub</h3>
+                            <p>Certificado Fernanda Kipper Dev — cobre controle de versão, colaboração e fluxo de
+                                trabalho no GitHub.</p>
+                            <button type="button" class="link cert-link"
+                                data-cert="certificates/fernandakipperdev_git_github.pdf">Ver certificado</button>
                         </article>
                         <article class="cert-card">
                             <h3>JavaScript: APIs</h3>

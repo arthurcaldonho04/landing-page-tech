@@ -1,4 +1,4 @@
-const certLinks = document.querySelectorAll('.cert-link');
+const certLinks = document.querySelectorAll('.cert-link[data-cert]');
 const certModal = document.getElementById('certModal');
 const certModalFrame = document.getElementById('certModalFrame');
 const certModalClose = document.getElementById('certModalClose');
