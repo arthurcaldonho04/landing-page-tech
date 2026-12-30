@@ -6,10 +6,12 @@ import { SectionHeader } from './shared'
 
 const FILES = [
   { file: 'imersao_alura_arquitetura_web_ia', width: 1443, height: 1558 },
-  { file: 'fernandakipperdev_git_github', width: 1440, height: 1778 },
+  { file: 'fernandakipperdev_git_github', width: 1440, height: 1864 },
   { file: 'alura_javascript_consumindo_dados_api', width: 2112, height: 1421 },
   { file: 'alura_javascript_manipulando_dom', width: 2112, height: 1421 },
   { file: 'alura_javascript_conhecendo_arrays', width: 2112, height: 1421 },
+  { file: 'alura_logica_programacao_javascript', width: 2107, height: 1413 },
+  { file: 'alura_comecando_programacao', width: 2107, height: 1413 },
 ]
 
 function Lightbox({ index, setIndex }: { index: number | null; setIndex: (i: number | null) => void }) {

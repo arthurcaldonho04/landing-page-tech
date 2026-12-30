@@ -75,7 +75,6 @@ export function Footer() {
     <footer className="border-t border-line py-8">
       <div className="wrap flex flex-wrap items-center justify-between gap-4 text-[13px] text-mut">
         <p>© 2026 Arthur R. Caldonho — {t.footer.rights}</p>
-        <p>{t.footer.made} <span className="text-accent">♥</span> {t.footer.and}</p>
         <a href="#home" className="icon-btn" aria-label={t.ui.backToTop}><Icon name="up" /></a>
       </div>
     </footer>

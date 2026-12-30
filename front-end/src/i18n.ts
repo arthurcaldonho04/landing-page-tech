@@ -52,6 +52,8 @@ const pt = {
       ['JavaScript: APIs', 'Certificado Alura — consumindo e tratando dados de uma API com JavaScript.'],
       ['JavaScript: DOM', 'Certificado Alura — manipulação do DOM na web com JavaScript.'],
       ['JavaScript: Arrays', 'Certificado Alura — fundamentos e manipulação de arrays em JavaScript.'],
+      ['Lógica de Programação', 'Certificado Alura — lógica de programação com JavaScript.'],
+      ['Começando em Programação', 'Certificado Alura — carreira e primeiros passos em programação.'],
     ],
   },
   experience: {
@@ -68,7 +70,7 @@ const pt = {
     failed: 'Não foi possível enviar. Tente de novo ou escreva para', subject: 'Contato - Landing Page',
     draft: 'Seu programa de e-mail deve abrir com a mensagem pronta. Se não abrir, escreva para',
   },
-  footer: { rights: 'Todos os direitos reservados.', made: 'Feito com', and: 'e React' },
+  footer: { rights: 'Todos os direitos reservados.' },
   palette: { title: 'Paleta de comandos', placeholder: 'Digite um comando ou busque…', empty: 'Nenhum resultado.', go: 'Ir para', actions: 'Ações', open: 'Abrir', theme: 'Alternar tema', lang: 'Mudar idioma para inglês' },
 }
 
@@ -126,6 +128,8 @@ const en: Dict = {
       ['JavaScript: APIs', 'Alura certificate — consuming and handling API data with JavaScript.'],
       ['JavaScript: DOM', 'Alura certificate — DOM manipulation on the web with JavaScript.'],
       ['JavaScript: Arrays', 'Alura certificate — array fundamentals and manipulation in JavaScript.'],
+      ['Programming Logic', 'Alura certificate — programming logic with JavaScript.'],
+      ['Getting Started in Programming', 'Alura certificate — career and first steps in programming.'],
     ],
   },
   experience: {
@@ -142,7 +146,7 @@ const en: Dict = {
     failed: 'Could not send. Try again or write to', subject: 'Contact - Landing Page',
     draft: 'Your email app should open with the message ready. If it does not, write to',
   },
-  footer: { rights: 'All rights reserved.', made: 'Made with', and: 'and React' },
+  footer: { rights: 'All rights reserved.' },
   palette: { title: 'Command palette', placeholder: 'Type a command or search…', empty: 'No results.', go: 'Go to', actions: 'Actions', open: 'Open', theme: 'Toggle theme', lang: 'Switch language to Portuguese' },
 }
 
